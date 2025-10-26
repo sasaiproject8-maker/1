@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeyondWords</title>
+  <link rel="stylesheet" href="styleindex.css">
+</head>
+<body>
+
+  <div class="parallax"></div>
+
+  <header>
+    <nav class="navbar">
+      <div class="navbar-container">
+        <a href="demo.html" class="navbar-brand">
+          <img src="logo.png" alt="Logo" class="navbar-logo">
+          <span class="beyondwords">BeyondWords</span>
+        </a>
+      </div>
+    </nav>
+
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="alphabet.html">Alphabet</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="practice.html">Practice</a>
+    </nav>
+  </header>
+  
+  <section class="home">
+    <div class="home-img">
+      <img src="main.jpg" alt="Main image">
+    </div>
+    <div class="home-content">
+      <h1><span>Mauritian</span> Sign Language</h1>
+      <h3 class="typing-text">Made <span></span></h3>
+      <br><br><br><br><br><br>
+
+      <p class="intro-text movable paragraph">
+        <span class="hover-pop">Discover</span>
+        <span class="hover-pop">Mauritian</span>
+        <span class="hover-pop">Sign</span>
+        <span class="hover-pop">Language</span>
+        <span class="hover-pop">with</span>
+        <span class="hover-pop">ease</span>
+        <span class="hover-pop">and</span>
+        <span class="hover-pop">clarity</span>
+        <span class="hover-pop">Learn</span>
+        <span class="hover-pop">step</span>
+        <span class="hover-pop">by</span>
+        <span class="hover-pop">step</span>
+        <span class="hover-pop">through</span>
+        <span class="hover-pop">guided</span>
+        <span class="hover-pop">lessons,</span>
+        <span class="hover-pop">interactive</span>
+        <span class="hover-pop">visuals,</span>
+        <span class="hover-pop">and</span>
+        <span class="hover-pop">fun</span>
+        <span class="hover-pop">in</span>
+        <span class="hover-pop">practice</span>
+        <span class="hover-pop">activities</span>
+        <span class="hover-pop">that</span>
+        <span class="hover-pop">make</span>
+        <span class="hover-pop">communication</span>
+        <span class="hover-pop">simple,</span>
+        <span class="hover-pop">accessible,</span>
+        <span class="hover-pop">and</span>
+        <span class="hover-pop">enjoyable</span>
+        <span class="hover-pop">everyone,</span>
+        <span class="hover-pop">anytime</span>
+        <span class="hover-pop">and</span>
+        <span class="hover-pop">anywhere.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Extra section with white boxes -->
+  <div class="extra-section">
+    <div class="extra-box first-box-up">
+      <h2>Tutorial</h2>
+      <p>Learn the sign language for "Thank you"</p>
+      <!-- Using the video format (WebM) inside the videos folder -->
+      <video autoplay loop muted playsinline width="250">
+        <source src="videos/thankyou.webm" type="video/webm">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+    <div class="extra-box">
+      <h2>Tutorial</h2>
+      <p>Learn the sign language for "Hello"</p>
+      <!-- Using the video format (WebM) inside the videos folder -->
+      <video autoplay loop muted playsinline width="250">
+        <source src="videos/hello.webm" type="video/webm">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener("scroll", function() {
+      const header = document.querySelector("header");
+      if (window.scrollY > 20) {
+        header.classList.add("scrolled");
+      } else {
+        header.classList.remove("scrolled");
+      }
+    });
+  </script>
+
+  <!-- Dialogflow Messenger -->
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+  <df-messenger
+    intent="WELCOME"
+    chat-title="SASbot"
+    agent-id="9a2fc8cb-3d01-49b5-ad52-ad5cb66c8023"
+    language-code="en"
+    chat-icon="images/logo.png">
+  </df-messenger>
+
+</body>
+</html>
